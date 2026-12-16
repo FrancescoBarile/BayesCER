@@ -30,5 +30,6 @@
 #' Efficient Bayesian inference for multiple network data.
 #' Accepted for publication in \emph{Statistics and Probability Letters}.
 #'
+#' @usage marg_lik_CER_gCER(alpha, n, n_0, G_bar, W)
 #' @name marg_lik_CER_gCER
 NULL

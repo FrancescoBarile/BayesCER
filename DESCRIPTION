@@ -16,7 +16,8 @@ Description: Provides Bayesian methods for modeling graph-valued data
     through generalized centered Erdős–Rényi models. The package
     implements Bayesian inference and computational procedures for
     analyzing network data, including the computation of graph
-    summaries such as the clustering coefficient.
+    summaries such as the clustering coefficient. For methodological details, 
+    see Barile, Capozio and Nipoti (2027) <doi:10.1016/j.spl.2026.111044>.
 License: LGPL (>= 3)
 Encoding: UTF-8
 LazyData: true

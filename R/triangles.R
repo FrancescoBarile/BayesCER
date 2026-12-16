@@ -21,5 +21,6 @@
 #' therefore divided by three to obtain the total number of
 #' distinct triangles.
 #'
+#' @usage triangles(a, N, nw)
 #' @name triangles
 NULL

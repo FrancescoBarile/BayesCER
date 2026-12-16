@@ -520,6 +520,11 @@ gCER_inference_v1 <- function(G_bar, n,
 #' @param seed `[numeric]` The seed to set to run the Gibbs sampler
 #'
 #' @return `[list]` A list containing the inferential output.
+#' @examples
+#' G_sum <- c(0, 2, 4, 1, 3, 4)
+#' result <- gCER_inference(G_sum, n = 4)
+#' result$alpha_hat
+#' result$C_hat
 #' @importFrom parallel detectCores
 #' @importFrom stats optim runif
 #' @export

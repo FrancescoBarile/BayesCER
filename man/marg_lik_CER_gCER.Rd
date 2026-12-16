@@ -3,6 +3,9 @@
 \name{marg_lik_CER_gCER}
 \alias{marg_lik_CER_gCER}
 \title{Compute the negative log marginal likelihood under the gCER model}
+\usage{
+marg_lik_CER_gCER(alpha, n, n_0, G_bar, W)
+}
 \arguments{
 \item{alpha}{Value of the scale parameter, with
 \eqn{0 < \alpha < 0.5}.}

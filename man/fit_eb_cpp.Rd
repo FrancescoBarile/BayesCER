@@ -3,6 +3,9 @@
 \name{fit_eb_cpp}
 \alias{fit_eb_cpp}
 \title{Fit the empirical Bayes model}
+\usage{
+fit_eb_cpp(counts, n)
+}
 \arguments{
 \item{counts}{Integer vector containing the observed edge counts
 across the networks or observations.}

@@ -24,5 +24,6 @@
 #' that `C` represents the upper triangular part of a symmetric
 #' adjacency matrix, excluding the diagonal.
 #'
+#' @usage exact_graph_stats(C)
 #' @name exact_graph_stats
 NULL

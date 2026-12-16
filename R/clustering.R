@@ -15,5 +15,6 @@
 #'
 #' @return The expected global clustering coefficient.
 #'
+#' @usage clustering(a, edges, d2, T, N)
 #' @name clustering
 NULL

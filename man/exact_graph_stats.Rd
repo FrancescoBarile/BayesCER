@@ -3,6 +3,9 @@
 \name{exact_graph_stats}
 \alias{exact_graph_stats}
 \title{Compute exact graph statistics}
+\usage{
+exact_graph_stats(C)
+}
 \arguments{
 \item{C}{Integer vector containing the upper-triangular entries
 of the network adjacency matrix, stored column-wise.

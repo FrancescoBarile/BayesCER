@@ -3,6 +3,10 @@
 \name{optimized_gibbs}
 \alias{optimized_gibbs}
 \title{Perform optimized Gibbs sampling for generalized CER models}
+\usage{
+optimized_gibbs(counts, n, keep = 1000L, burn = 1000L,
+  thin = 10L, seed = 123456L)
+}
 \arguments{
 \item{counts}{Integer vector containing the observed edge counts
 for each possible edge across the observed networks or replicates.

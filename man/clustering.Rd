@@ -3,6 +3,9 @@
 \name{clustering}
 \alias{clustering}
 \title{Compute the expected global clustering coefficient}
+\usage{
+clustering(a, edges, d2, T, N)
+}
 \arguments{
 \item{a}{Model parameter controlling the edge probabilities.}
 

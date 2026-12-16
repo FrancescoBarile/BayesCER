@@ -69,5 +69,7 @@
 #' Efficient Bayesian inference for multiple network data.
 #' Accepted for publication in Statistics and Probability Letters.
 #'
+#' @usage optimized_gibbs(counts, n, keep = 1000L, burn = 1000L,
+#'   thin = 10L, seed = 123456L)
 #' @name optimized_gibbs
 NULL

@@ -211,7 +211,9 @@ double marg_lik_CER_gCER_par(double alpha,
   // f1_values, f2_values);
 
   // Parallelize the loop from 0 to M (the length of the vectors)
-  RcppParallel::parallelFor(0, M, task);
+  RcppParallel::parallelFor(
+    0, M, task, std::max(1, M / 2 + M % 2), 2
+  );
 
   // Print f1 and f2 values after parallel execution
   // for (int i = 0; i < M; ++i) {

@@ -50,3 +50,9 @@ the EB method to maximize the marginal likelihood w.r.t. alpha.}
 \description{
 Generalized CER model inference
 }
+\examples{
+G_sum <- c(0, 2, 4, 1, 3, 4)
+result <- gCER_inference(G_sum, n = 4)
+result$alpha_hat
+result$C_hat
+}

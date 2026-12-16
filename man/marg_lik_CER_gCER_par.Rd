@@ -4,6 +4,9 @@
 \alias{marg_lik_CER_gCER_par}
 \title{Compute the negative log marginal likelihood under the gCER model
 using parallel computation}
+\usage{
+marg_lik_CER_gCER_par(alpha, n, n_0, G_bar, W)
+}
 \arguments{
 \item{alpha}{Value of the scale parameter, with
 \eqn{0 < \alpha < 0.5}.}

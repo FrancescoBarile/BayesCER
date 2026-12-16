@@ -34,5 +34,6 @@
 #' The majority-rule center is computed as
 #' \deqn{\widehat C_j = \mathbb{I}(2\,\text{counts}_j \geq n).}
 #'
+#' @usage fit_eb_cpp(counts, n)
 #' @name fit_eb_cpp
 NULL

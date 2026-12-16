@@ -3,6 +3,9 @@
 \name{triangles}
 \alias{triangles}
 \title{Count the number of triangles in a graph}
+\usage{
+triangles(a, N, nw)
+}
 \arguments{
 \item{a}{Vector of unsigned 64-bit integers representing the
 bit-packed adjacency matrix. Each row occupies \code{nw}
