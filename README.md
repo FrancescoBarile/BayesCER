@@ -1,6 +1,7 @@
 # Companion Code
 
-This repository contains the companion code for the preprint **“Efficient Bayesian Inference for Multiple Network Data.”** (https://arxiv.org/abs/2610.01532)
+This repository contains the companion code for the published article **“Efficient Bayesian Inference for Multiple Network Data”**. (https://doi.org/10.1016/j.spl.2026.111044)
+
 
 The repository illustrates the simulation study presented in the article. The code is implemented in R and relies on the **BayesCER** package, which is included in this repository.
 
